@@ -1,3 +1,4 @@
+import { maxAuthorTitle } from "../article-author.js";
 export const watchTheTaxRollMoveArticle = {
   canonicalPath: "articles/watch-the-tax-roll-move/",
   legacyQueryValue: "watch-the-tax-roll-move",
@@ -8,7 +9,7 @@ export const watchTheTaxRollMoveArticle = {
   displayDate: "July 8, 2026",
   author: "Max Quattromani",
   authorEmail: "max@maxquatrromani.com",
-  authorTitle: "Certified in Nebraska Property Assessment",
+  authorTitle: maxAuthorTitle,
   readingMinutes: 6,
   wordCount: 1200,
   lengthLabel: "interactive-case-study",

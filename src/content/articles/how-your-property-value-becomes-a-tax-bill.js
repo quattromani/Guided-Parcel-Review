@@ -1,3 +1,4 @@
+import { maxAuthorTitle } from "../article-author.js";
 export const howYourPropertyValueBecomesATaxBillArticle = {
   id: "how-your-property-value-becomes-a-tax-bill",
   slug: "how-your-property-value-becomes-a-tax-bill",
@@ -7,7 +8,7 @@ export const howYourPropertyValueBecomesATaxBillArticle = {
   subtitle: "A guided Nebraska explainer for understanding what a valuation notice means, what to check first, how fairness is reviewed, and how value eventually becomes taxes.",
   author: "Max Quattromani",
   authorEmail: "max@maxquatrromani.com",
-  authorTitle: "Certified in Nebraska Property Assessment",
+  authorTitle: maxAuthorTitle,
   location: "Nebraska",
   tags: [
     "Nebraska property taxes",

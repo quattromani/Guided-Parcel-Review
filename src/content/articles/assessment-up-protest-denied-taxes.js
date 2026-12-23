@@ -1,3 +1,4 @@
+import { maxAuthorTitle } from "../article-author.js";
 export const assessmentUpProtestDeniedTaxesArticle = {
   id: "protest-paradox",
   slug: "assessment-up-protest-denied-taxes",
@@ -7,7 +8,7 @@ export const assessmentUpProtestDeniedTaxesArticle = {
   subtitle: "A case study showing why property taxes can fall after an assessment increase, and how levy compression changes the tax impact of a valuation notice.",
   author: "Max Quattromani",
   authorEmail: "max@maxquatrromani.com",
-  authorTitle: "Certified in Nebraska Property Assessment",
+  authorTitle: maxAuthorTitle,
   location: "Gage County",
   tags: ["Gage County", "Levy Compression", "Property Tax"],
   displayDate: "June 23, 2026",

@@ -1,9 +1,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 
-const articleSource = readFileSync(new URL("../src/content/articles/assessment-season-ends-budget-season-begins.js", import.meta.url), "utf8");
-const articleModule = await import(`data:text/javascript;base64,${Buffer.from(articleSource).toString("base64")}`);
-const article = articleModule.assessmentSeasonEndsBudgetSeasonBeginsArticle;
+import { assessmentSeasonEndsBudgetSeasonBeginsArticle as article } from "../src/content/articles/assessment-season-ends-budget-season-begins.js";
 const manifest = JSON.parse(readFileSync(new URL("../data/app/articles.json", import.meta.url), "utf8"));
 const html = readFileSync(new URL("../articles/assessment-season-ends-budget-season-begins/index.html", import.meta.url), "utf8");
 const route = readFileSync(new URL("../src/routes/assessment-season-ends-budget-season-begins.js", import.meta.url), "utf8");
@@ -14,6 +12,7 @@ function metaContent(attribute, value) {
   return html.match(new RegExp(`<meta\\s+${attribute}="${escaped}"\\s+content="([^"]*)"\\s*/?>`))?.[1] || "";
 }
 
+assert.equal(article.authorTitle, manifest.defaults.author.title);
 assert.ok(manifestArticle, "assessment-season article is registered in the article manifest");
 assert.equal(manifestArticle.excerpt, article.description, "article-roll excerpt matches the canonical description");
 assert.equal(manifestArticle.social.description, article.socialDescription, "manifest social copy matches the canonical social description");

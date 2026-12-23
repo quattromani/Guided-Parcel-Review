@@ -255,6 +255,7 @@ async function auditArticlePage(context, article, viewport, theme) {
         trustRowHasReaderCount: text(".article-trust-signals").includes("Read by 199 people"),
         trustRowHasDeadSeparator: /\|\s*\||^\s*\||\|\s*$/.test(text(".article-trust-signals")),
         authorText: text(".article-author-attribution"),
+        authorTitle: text(".article-author-title"),
         authorHasDateOrByline: /\b(By|Published|Updated|Current as of|Read by|\d{4})\b/.test(text(".article-author-attribution")),
         visibleTopics: [...document.querySelectorAll(".article-entry-tags, .ges-tags, .ges-pill-list")]
           .filter(node => node.offsetParent !== null && !node.closest("[data-article-card]")).length,
@@ -277,7 +278,7 @@ async function auditArticlePage(context, article, viewport, theme) {
     softAssert(state.publicationMeta.startsWith("Published "), article, viewport, theme, `publication meta missing published label: ${state.publicationMeta}`);
     softAssert(!state.publicationMetaHasDeadSeparator, article, viewport, theme, "publication meta has a dead separator");
     softAssert(state.authorText.includes("Max Quattromani"), article, viewport, theme, "author name missing");
-    softAssert(state.authorText.includes("Certified in Nebraska Property Assessment"), article, viewport, theme, "author credential is not normalized");
+    softAssert(state.authorTitle === manifest.defaults.author.title, article, viewport, theme, "author credential is not normalized");
     softAssert(!state.authorText.includes("Nebraska Certified Assessor"), article, viewport, theme, "stale author credential found");
     softAssert(!state.authorHasDateOrByline, article, viewport, theme, `author block includes date/byline/metrics: ${state.authorText}`);
     softAssert(state.visibleTopics === 0, article, viewport, theme, "visible article topic/tag pills found outside article roll");

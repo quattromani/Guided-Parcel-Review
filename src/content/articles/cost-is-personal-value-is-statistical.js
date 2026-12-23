@@ -1,3 +1,4 @@
+import { maxAuthorTitle } from "../article-author.js";
 export const costPersonalValueStatisticalArticle = {
   id: "cost-personal-value-statistical",
   slug: "cost-is-personal-value-is-statistical",
@@ -8,7 +9,7 @@ export const costPersonalValueStatisticalArticle = {
   description: "A plain-English explanation of why Nebraska assessments use market value, qualified sales, and mass appraisal instead of treating each purchase price as the tax value forever.",
   author: "Max Quattromani",
   authorEmail: "max@maxquatrromani.com",
-  authorTitle: "Certified in Nebraska Property Assessment",
+  authorTitle: maxAuthorTitle,
   displayDate: "July 8, 2026",
   publishedDate: "2026-07-08T15:00:00-05:00",
   modifiedDate: "2026-07-08T15:00:00-05:00",

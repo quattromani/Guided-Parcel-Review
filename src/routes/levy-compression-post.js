@@ -1,3 +1,4 @@
+import { maxAuthorTitle } from "../content/article-author.js";
 import { escapeHtml } from "../utils/html.js?v=20260701-article-polish-4";
 import { loadPropertyManifest } from "../data-service.js?v=20260701-article-polish-4";
 import {
@@ -20,7 +21,7 @@ const ARTICLE_SUBTITLE = "A plain-language guide and calculator for homeowners t
 const ARTICLE_DESCRIPTION = "A draft GES article and calculator explaining why a higher assessment does not automatically mean the tax bill rises by the same percentage.";
 const ARTICLE_AUTHOR = "Max Quattromani";
 const ARTICLE_AUTHOR_EMAIL = "max@maxquatrromani.com";
-const ARTICLE_AUTHOR_TITLE = "Certified in Nebraska Property Assessment";
+const ARTICLE_AUTHOR_TITLE = maxAuthorTitle;
 const ARTICLE_DISPLAY_DATE = "Draft updated July 1, 2026";
 const ARTICLE_MODIFIED_DATE = "2026-07-01";
 const ARTICLE_READING_TIME_MINUTES = 7;

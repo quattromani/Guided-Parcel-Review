@@ -1,3 +1,4 @@
+import { maxAuthorTitle } from "../content/article-author.js";
 import { escapeHtml } from "../utils/html.js?v=20260701-article-polish-4";
 import {
   installGuideUtilityLanguage,
@@ -29,7 +30,7 @@ const ARTICLE_SUBTITLE = articleSource.subtitle;
 const ARTICLE_AUTHOR = articleSource.author;
 const ARTICLE_AUTHOR_EMAIL = articleSource.authorEmail;
 const ARTICLE_AUTHOR_IMAGE = articleSource.assets.authorImage;
-const ARTICLE_AUTHOR_TITLE = "Certified in Nebraska Property Assessment";
+const ARTICLE_AUTHOR_TITLE = maxAuthorTitle;
 const ARTICLE_LOCATION = articleSource.location;
 const ARTICLE_TAGS = articleSource.tags ?? [ARTICLE_LOCATION].filter(Boolean);
 const ARTICLE_DISPLAY_DATE = articleSource.displayDate;

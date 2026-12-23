@@ -1,3 +1,4 @@
+import { maxAuthorTitle } from "../article-author.js";
 export const assessmentSeasonEndsBudgetSeasonBeginsArticle = {
   id: "assessment-season-ends-budget-season-begins",
   canonicalPath: "articles/assessment-season-ends-budget-season-begins/",
@@ -12,7 +13,7 @@ export const assessmentSeasonEndsBudgetSeasonBeginsArticle = {
   currentAsOfDate: "2026-07-31",
   author: "Max Quattromani",
   authorEmail: "max@maxquatrromani.com",
-  authorTitle: "Certified in Nebraska Property Assessment",
+  authorTitle: maxAuthorTitle,
   readingMinutes: 5,
   wordCount: 983,
   categories: ["Property Tax", "Assessment", "Equalization", "Calendar", "Research"],
